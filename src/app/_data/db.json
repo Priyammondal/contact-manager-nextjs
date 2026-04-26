@@ -1,0 +1,36 @@
+{
+  "contacts": [
+    {
+      "name": "Komal Khedkar",
+      "email": "komal@qa.com",
+      "userId": "1",
+      "id": 2
+    },
+    {
+      "name": "Priyam Mondal",
+      "email": "priyam@dev.com",
+      "userId": "1",
+      "id": 3
+    },
+    {
+      "name": "Pabitra",
+      "email": "pabitra@devops.com",
+      "userId": "2",
+      "id": 4
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "name": "user1",
+      "email": "user1@gmail.com",
+      "password": "123456"
+    },
+    {
+      "id": "2",
+      "name": "user2",
+      "email": "user2@gmail.com",
+      "password": "123456"
+    }
+  ]
+}
